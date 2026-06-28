@@ -6,6 +6,10 @@ CS Undergraduate | Frontend Developer (HTML/CSS/JS) | Open to internships (remot
 - Live: https://ridafatima-dev.netlify.app/
 - GitHub repo: https://github.com/ridafatima-dev/portfolio-project
 
+## Projects
+- Portfolio Website (HTML/CSS/JS): https://github.com/ridafatima-dev/portfolio-project
+- CRUD App (PHP + MySQL): https://github.com/ridafatima-dev/crud-php-mysql
+
 ## Skills
 - HTML, CSS, JavaScript, PHP
 - Responsive UI / Landing pages
