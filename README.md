@@ -9,6 +9,8 @@ CS Undergraduate | Frontend Developer (HTML/CSS/JS) | Open to internships (remot
 ## Projects
 - Portfolio Website (HTML/CSS/JS): https://github.com/ridafatima-dev/portfolio-project
 - CRUD App (PHP + MySQL): https://github.com/ridafatima-dev/crud-php-mysql
+- Student Registration (PHP): https://github.com/ridafatima-dev/student-registration-php
+- Fake News Detector (Python + Flask): https://github.com/ridafatima-dev/fake-news-detector
 
 ## Skills
 - HTML, CSS, JavaScript, PHP
